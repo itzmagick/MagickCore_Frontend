@@ -1,0 +1,41 @@
+name: magickcore
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  http: ^1.6.0 # AJOUTÉ : Pour tes appels vers Django
+  font_awesome_flutter: ^10.7.0 # AJOUTÉ : Pour ton icône de bouclier
+  google_fonts: ^8.1.0
+  intl: ^0.20.2
+  flutter_localizations:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.13.1 # CORRIGÉ : Alignement ici
+
+flutter:
+  uses-material-design: true
+
+  # AJOUTÉ : Indispensable pour que Flutter trouve ton icône
+  assets:
+    - assets/icon/magickcore_app_icon.jpg
+    - assets/icon/login_image.jpg
+
+# Section de configuration de l'icône
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/icon/magickcore_app_icon.jpg"
+  min_sdk_android: 21
+  adaptive_icon_background: "#0A0A0A" # Ajoute un fond noir pour l'icône Android
+  adaptive_icon_foreground: "assets/icon/magickcore_app_icon.jpg"
